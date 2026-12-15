@@ -10,7 +10,7 @@ final class ArithmeticChallenge
 
     private static function purpose(string $purpose): void
     {
-        if(!in_array($purpose,['login','registration'],true))throw new \InvalidArgumentException('Invalid challenge purpose');
+        if(!in_array($purpose,['login','registration','recovery'],true))throw new \InvalidArgumentException('Invalid challenge purpose');
     }
 
     public static function issue(string $purpose): string
