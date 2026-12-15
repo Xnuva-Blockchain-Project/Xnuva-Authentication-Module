@@ -42,3 +42,7 @@ Independent review and host-application integration qualification are still requ
 Reusable rate-limit adapters, CSRF helpers, password policy, email verification and secure session helpers may be developed separately. These are not implemented in this initial candidate. Applications retain their existing safeguards until independently qualified replacements exist.
 
 No credentials, member records, database configuration or payment logic belong in this repository.
+
+## AUTH-02 (0.2.0-dev)
+
+UsernamePolicy, PasswordSecurity, RecoveryCodes and AttemptKeys are implemented as independent native primitives. See docs/identity-recovery.md. Persistent counters, account transactions and session invalidation remain the host application's responsibility. Run php tests/identity-recovery.php in addition to the existing arithmetic suite. No external authentication or email required.
